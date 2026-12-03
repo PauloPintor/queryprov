@@ -1,4 +1,4 @@
-# Beyond Query Syntax and Results: Data Provenance for Detecting Unusual Database Executions
+# Identifying Unusual Database Query Executions through Query-Level Provenance
 
 This repository accompanies the article by **Paulo Pintor, Rogério Luís Costa,
 and José Moreira**. It provides a labelled SQL workload and a Python pipeline
